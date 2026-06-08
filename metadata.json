@@ -1,0 +1,6 @@
+{
+  "name": "Smart Attendance",
+  "description": "An interactive smart attendance app featuring geofencing, custom range settings, mock GPS stimulation, and beautiful Material 3 list dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
